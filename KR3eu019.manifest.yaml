@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eu019_000.yaml, hash: 'sha256:e6b95964afe6d4aad15980d66df8bcec011cbfd1a3b3049596e52ca04896e96a'}
+  - {seq: 0, filename: KR3eu019_000.yaml, hash: 'sha256:4d53c37b3716615761a69ea791d9d6a66db527923d65c3ecb8ec07ad797d7208'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eu019_000.markers.yaml, hash: 'sha256:7ec61a0b12b405eef86013f93bfdfd60cc527a4f6aa4088bd214d3a19410b8f6'}
+  - {seq: 0, role: markers, filename: assets/KR3eu019_000.markers.yaml, hash: 'sha256:7ed8e5ef79ca72093af099b0cb1b8c92bbb32e33f0cadb6dd69c8e9eedd56956'}
 table_of_contents:
 - ref:
     seq: 0
@@ -321,7 +321,4 @@ table_of_contents:
   label: 運氣當審常變歌
   type: section
   level: 2
-hash: sha256:9854e76b10d8554e34d0b064378c7b534b361e29225c26a7b38415a14daa3ae8
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0eb046c0750d8e5365435f3bb21bb6dd474671c3fa0dbecc4daf3602fa5d66d5
