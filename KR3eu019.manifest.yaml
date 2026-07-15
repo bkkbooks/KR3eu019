@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eu019/v1
 canonical_location: https://kanripo.org/bkk/KR3eu019/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 醫宗金鑑·運氣要訣
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eu019_000.yaml, hash: 'sha256:4d53c37b3716615761a69ea791d9d6a66db527923d65c3ecb8ec07ad797d7208'}
+  - {seq: 0, filename: KR3eu019_000.yaml, hash: 'sha256:e0ef357afc3230d5274ee8698b3f07791a0ab7fc95f940a649aa80703393e8d1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eu019_000.markers.yaml, hash: 'sha256:7ed8e5ef79ca72093af099b0cb1b8c92bbb32e33f0cadb6dd69c8e9eedd56956'}
+  - {seq: 0, role: markers, filename: assets/KR3eu019_000.markers.yaml, hash: 'sha256:cda936c0347f3ecab308abcb71d769e936b8a6afd028714ad5bb98ab032a5b95'}
 table_of_contents:
 - ref:
     seq: 0
@@ -321,4 +321,7 @@ table_of_contents:
   label: 運氣當審常變歌
   type: section
   level: 2
-hash: sha256:0eb046c0750d8e5365435f3bb21bb6dd474671c3fa0dbecc4daf3602fa5d66d5
+hash: sha256:e8b1ee9d2ef94626763402dd8ea9d1e3d2fbab8a346c3d104128e1ab51b780bc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
